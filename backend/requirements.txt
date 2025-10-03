@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy>=1.4
+psycopg2-binary
+aiofiles
+python-multipart
+sentence-transformers
+faiss-cpu
+PyPDF2
+python-docx
+pandas
+rapidfuzz
+requests
